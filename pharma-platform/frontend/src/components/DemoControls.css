@@ -1,0 +1,44 @@
+.demo-controls-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+    border: 1px dashed #2563eb;
+}
+
+.demo-controls-card h3 {
+    margin-top: 0;
+    color: #1e293b;
+}
+
+.button-group {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.button-group button {
+    flex: 1;
+    padding: 0.75rem;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.button-group button:hover {
+    opacity: 0.9;
+}
+
+.button-group button.danger {
+    background: #dc2626;
+}
+
+.button-group button:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}

@@ -1,0 +1,188 @@
+.verify-page {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 1rem;
+    font-family: 'Inter', sans-serif;
+}
+
+.verify-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.verify-header h1 {
+    font-size: 2.2rem;
+    color: #1e293b;
+    margin-bottom: 0.5rem;
+}
+
+.verify-header p {
+    color: #64748b;
+}
+
+.loader {
+    text-align: center;
+    padding: 2rem;
+    font-weight: 600;
+    color: #2563eb;
+}
+
+/* Result Card Styles */
+.result-card {
+    padding: 2.5rem;
+    border-radius: 16px;
+    background: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e2e8f0;
+}
+
+.result-card.success {
+    border-top: 8px solid #22c55e;
+}
+
+.result-card.warning {
+    border-top: 8px solid #dc2626;
+    background: #fef2f2;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    margin-bottom: 1.5rem;
+}
+
+.success .status-badge {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.warning .status-badge {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background: #f8fafc;
+    border-radius: 12px;
+}
+
+.detail-item label {
+    display: block;
+    font-size: 0.75rem;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.25rem;
+}
+
+.detail-item span {
+    font-weight: 600;
+    color: #334155;
+}
+
+.expired {
+    color: #dc2626 !important;
+}
+
+/* Timeline Styles */
+.timeline {
+    margin-top: 2rem;
+    padding-left: 1rem;
+    border-left: 2px dashed #cbd5e1;
+}
+
+.timeline-step {
+    position: relative;
+    padding-left: 2rem;
+    padding-bottom: 2rem;
+}
+
+.step-dot {
+    position: absolute;
+    left: -9px;
+    top: 4px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #2563eb;
+    border: 3px solid white;
+}
+
+.step-content h4 {
+    margin: 0;
+    color: #1e293b;
+}
+
+.step-content p {
+    margin: 4px 0;
+    font-size: 0.9rem;
+    color: #64748b;
+}
+
+.step-content small {
+    color: #94a3b8;
+}
+
+.blockchain-proof {
+    background: #f1f5f9;
+    padding: 1rem;
+    border-radius: 8px;
+    border-left: 4px solid #0ea5e9;
+    margin: 1.5rem 0;
+    font-size: 0.85rem;
+}
+
+.blockchain-proof h4 {
+    margin: 0 0 0.5rem 0;
+    color: #0f172a;
+}
+
+.blockchain-proof code {
+    color: #0369a1;
+    word-break: break-all;
+}
+
+.expiry-alert {
+    background: #fee2e2;
+    color: #dc2626;
+    padding: 0.75rem;
+    border-radius: 8px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.security-note {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    margin-top: 1rem;
+}
+
+.result-card.error h2 {
+    color: #dc2626;
+}
+
+.reset-btn {
+    width: 100%;
+    margin-top: 2rem;
+    padding: 1rem;
+    background: #334155;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.reset-btn:hover {
+    background: #1e293b;
+}

@@ -1,0 +1,109 @@
+.create-batch-container {
+    padding: 2rem;
+    max-width: 1000px;
+}
+
+.create-batch-container h1 {
+    color: #0f172a;
+    margin-bottom: 0.5rem;
+}
+
+.create-batch-container p {
+    color: #64748b;
+    margin-bottom: 2rem;
+}
+
+.create-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.batch-form {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 0.5rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 1rem;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.submit-btn:hover {
+    background: #1d4ed8;
+}
+
+.qr-result-card {
+    background: #f0fdf4;
+    padding: 2rem;
+    border-radius: 12px;
+    border: 2px solid #22c55e;
+    text-align: center;
+}
+
+.qr-box {
+    background: white;
+    padding: 1.5rem;
+    display: inline-block;
+    border-radius: 8px;
+    margin: 1.5rem 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.qr-box img {
+    width: 200px;
+    height: 200px;
+}
+
+.batch-info {
+    text-align: left;
+    background: white;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+}
+
+.batch-info p {
+    margin: 0.5rem 0;
+    font-size: 0.9rem;
+}
+
+.print-btn {
+    width: 100%;
+    padding: 0.75rem;
+    background: #334155;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}

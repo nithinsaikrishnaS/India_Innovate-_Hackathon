@@ -1,0 +1,91 @@
+.verify-container {
+    max-width: 500px;
+    margin: 4rem auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.scan-btn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 1rem;
+}
+
+.scanner-wrapper {
+    margin-top: 2rem;
+    position: relative;
+}
+
+.cancel-btn {
+    margin-top: 1rem;
+    background: #64748b;
+    color: white;
+    border: none;
+    padding: 0.5rem 1.5rem;
+    border-radius: 8px;
+}
+
+.batch-details-card {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    text-align: left;
+}
+
+.seal {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.875rem;
+    margin-bottom: 1rem;
+}
+
+.seal.verified {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.seal.invalid {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.audit-trail {
+    margin-top: 1.5rem;
+}
+
+.trail-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    color: #64748b;
+}
+
+.trail-item.active {
+    color: #2563eb;
+    font-weight: 600;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background: #cbd5e1;
+    border-radius: 50%;
+}
+
+.trail-item.active .dot {
+    background: #2563eb;
+    box-shadow: 0 0 8px #2563eb;
+}
